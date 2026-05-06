@@ -1,2 +1,0 @@
-# UrbanGo
-URBANGO
